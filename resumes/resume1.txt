@@ -1,0 +1,15 @@
+Rishu Kumar Dubey
+Email: rishu@example.com
+
+Summary:
+Junior Python Developer with experience in Machine Learning projects such as credit card fraud detection and diabetes prediction.
+
+Skills:
+- Python, pandas, NumPy
+- scikit-learn, Machine Learning algorithms
+- NLP basics, text preprocessing
+- Streamlit, Git, GitHub
+
+Experience:
+- Built ML models for classification and regression
+- Created small Streamlit apps to showcase ML projects

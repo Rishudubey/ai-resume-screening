@@ -1,0 +1,15 @@
+Priya Singh
+Email: priya@example.com
+
+Summary:
+Data Analyst with strong skills in Python and data visualization.
+
+Skills:
+- Python, pandas, NumPy
+- Matplotlib, Seaborn, Power BI
+- Basic Machine Learning (regression, classification)
+- SQL, Excel
+
+Experience:
+- Worked on sales analysis and reporting
+- Built dashboards for business stakeholders.

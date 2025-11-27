@@ -1,0 +1,21 @@
+Job Title: Junior Python Developer (Machine Learning / NLP)
+
+We are looking for a Junior Python Developer with a strong interest in Machine Learning and Natural Language Processing.
+
+Responsibilities:
+- Work with Python, pandas, NumPy to clean and analyze data.
+- Build and evaluate ML models using scikit-learn.
+- Implement basic NLP pipelines for text classification and information extraction.
+- Collaborate with the team to deploy models into simple web apps or APIs.
+
+Required Skills:
+- Python programming
+- pandas, NumPy
+- scikit-learn
+- Machine Learning algorithms
+- NLP basics (tokenization, stopwords, text cleaning)
+- Git / GitHub
+
+Nice to Have:
+- Streamlit or Flask
+- Experience with real-life projects or internships.

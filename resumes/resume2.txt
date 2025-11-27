@@ -1,0 +1,13 @@
+Amit Verma
+Email: amit@example.com
+
+Summary:
+Web developer with experience in HTML, CSS, JavaScript and React. Interested in backend development.
+
+Skills:
+- HTML, CSS, JavaScript
+- React, Node.js
+- Basic Python scripting
+
+Experience:
+- Built multiple static websites and a React SPA.
